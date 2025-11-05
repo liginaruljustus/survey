@@ -1,0 +1,50 @@
+export const statesAndDistricts = {
+  
+    "Thiruvallur": ["Gummidipoondi", "Ponneri", "Tiruttani", "Thiruvallur", "Poonamallee", "Avadi"],
+    "Chennai": [
+      "Maduravoyal", "Ambattur", "Madavaram", "Thiruvottiyur", "Dr. Radhakrishnan Nagar",
+      "Perambur", "Kolathur", "Villivakkam", "Thiru-Vi-Ka-Nagar", "Egmore", "Royapuram",
+      "Harbour", "Chepauk-Thiruvallikeni", "Thousand Lights", "Anna Nagar",
+      "Virugambakkam", "Saidapet", "Thiyagarayanagar", "Mylapore", "Velachery",
+      "Shozhinganallur", "Alandur"
+    ],
+    "Chengalpattu": ["Pallavaram", "Tambaram", "Chengalpattu", "Thiruporur", "Cheyyur", "Madurantakam"],
+    "Kancheepuram": ["Sriperumbudur", "Uthiramerur", "Kancheepuram"],
+    "Ranipet": ["Arakkonam", "Sholinghur", "Ranipet", "Arcot"],
+    "Vellore": ["Katpadi", "Vellore", "Anaikattu", "Kilvaithinankuppam", "Gudiyattam"],
+    "Tirupattur": ["Vaniyambadi", "Ambur", "Jolarpet", "Tirupattur"],
+    "Krishnagiri": ["Uthangarai", "Bargur", "Krishnagiri", "Veppanahalli", "Hosur", "Thalli"],
+    "Dharmapuri": ["Palacode", "Pennagaram", "Dharmapuri", "Pappireddippatti", "Harur"],
+    "Tiruvannamalai": ["Chengam", "Tiruvannamalai", "Kilpennathur", "Kalasapakkam", "Polur", "Arani", "Cheyyar", "Vandavasi"],
+    "Viluppuram": ["Gingee", "Mailam", "Tindivanam", "Vanur", "Villupuram", "Vikravandi"],
+    "Kallakurichi": ["Tirukkoyilur", "Ulundurpettai", "Rishivandiyam", "Sankarapuram", "Kallakurichi"],
+    "Salem": ["Gangavalli", "Attur", "Yercaud", "Omalur", "Mettur", "Edappadi", "Sankari", "Salem (West)", "Salem (North)", "Salem (South)", "Veerapandi"],
+    "Namakkal": ["Rasipuram", "Senthamangalam", "Namakkal", "Paramathi Velur", "Tiruchengodu", "Kumarapalayam"],
+    "Erode": ["Erode (East)", "Erode (West)", "Modakkurichi", "Perundurai", "Bhavani", "Anthiyur", "Gobichettipalayam", "Bhavanisagar"],
+    "Nilgiris": ["Udhagamandalam", "Gudalur", "Coonoor"],
+    "Tiruppur": ["Dharapuram", "Kangayam", "Avanashi", "Tiruppur (North)", "Tiruppur (South)", "Palladam", "Udumalaipettai", "Madathukulam"],
+    "Coimbatore": ["Mettupalayam", "Sulur", "Kavundampalayam", "Coimbatore (North)", "Thondamuthur", "Coimbatore (South)", "Singanallur", "Kinathukadavu", "Pollachi", "Valparai"],
+    "Dindigul": ["Palani", "Oddanchatram", "Athoor", "Nilakottai", "Natham", "Dindigul", "Vedasandur"],
+    "Karur": ["Aravakurichi", "Karur", "Krishnarayapuram", "Kulithalai"],
+    "Tiruchirappalli": ["Manapaarai", "Srirangam", "Tiruchirappalli (West)", "Tiruchirappalli (East)", "Thiruverumbur", "Lalgudi", "Manachanallur", "Musiri", "Thuraiyur"],
+    "Perambalur": ["Perambalur", "Kunnam"],
+    "Ariyalur": ["Ariyalur", "Jayankondam"],
+    "Cuddalore": ["Tittakudi", "Virudhachalam", "Neyveli", "Panruti", "Cuddalore", "Kurinjipadi", "Bhuvanagiri", "Chidambaram", "Kattumannarkoil"],
+    "Mayiladuthurai": ["Sirkazhi", "Mayiladuturai", "Poompuhar"],
+    "Nagapattinam": ["Nagapattinam", "Kilvelur", "Vedaranyam"],
+    "Thiruvarur": ["Thiruthuraipoondi", "Mannargudi", "Thiruvarur", "Nannilam"],
+    "Thanjavur": ["Thiruvidaimarudur", "Kumbakonam", "Papanasam", "Thiruvaiyaru", "Thanjavur", "Orathanadu", "Pattukkottai", "Peravurani"],
+    "Pudukkottai": ["Gandarvakottai", "Viralimalai", "Pudukkottai", "Thirumayam", "Alangudi", "Aranthangi"],
+    "Sivaganga": ["Karaikudi", "Tiruppattur", "Sivaganga", "Manamadurai"],
+    "Madurai": ["Melur", "Madurai East", "Sholavandan", "Madurai North", "Madurai South", "Madurai Central", "Madurai West", "Thiruparankundram", "Thirumangalam", "Usilampatti"],
+    "Theni": ["Andipatti", "Periyakulam", "Bodinayakanur", "Cumbum"],
+    "Virudhunagar": ["Rajapalayam", "Srivilliputhur", "Sattur", "Sivakasi", "Virudhunagar", "Aruppukkottai", "Tiruchuli"],
+    "Ramanathapuram": ["Paramakudi", "Tiruvadanai", "Ramanathapuram", "Mudhukulathur"],
+    "Thoothukudi": ["Vilathikulam", "Thoothukkudi", "Tiruchendur", "Srivaikuntam", "Ottapidaram", "Kovilpatti"],
+    "Tenkasi": ["Sankarankovil", "Vasudevanallur", "Kadayanallur", "Tenkasi", "Alangulam"],
+    "Tirunelveli": ["Tirunelveli", "Ambasamudram", "Palayamkottai", "Nanguneri", "Radhapuram"],
+    "Kanniyakumari": ["Kanniyakumari", "Nagercoil", "Colachal", "Padmanabhapuram", "Vilavancode", "Killiyoor"]
+ 
+};
+
+export const states = Object.keys(statesAndDistricts);
